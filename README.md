@@ -95,7 +95,7 @@ Start your Express server:
 
 ---
 
-## 💻 Challanges and Lessons learned
+## 💻 Challenges and Lessons learned
 
 Many of the challenges I face can be read in the .txt file named "Bugs and Issues.txt". It's a very simple look into the issues I ran into.
 
